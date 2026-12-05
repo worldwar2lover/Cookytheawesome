@@ -1,5 +1,13 @@
 # Cookytheawesome
-Ok uh this is going to be the most boring info in the github........ soo hi ! my name is Cooky, you may call me that... you can call me she or they ! im from malaysia soo yeas.. asian  
+also, merry Christmas to everyone that celebrates!!! i don't okay.... but have a good jolly holidays !!!
+
+
+
+
+
+
+
+Ok uh this is going to be the most boring info in the github........(literally no pictures or coolio fontd no .... need to figure out) soo hi ! my name is Cooky, you may call me that... you can call me she or they ! im from malaysia soo yeas.. asian  
 
 
 
