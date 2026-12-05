@@ -39,7 +39,7 @@ I NEED FRIENDS... MOST OF MY FRIENDS ARE ALWAYS UNACTIVE AND I CANNOT HANDLE BEI
 
 
 
-ou not to mention my fandoms... countryhuman, countryball.. maybe, f1 sometimes, Hussain Abdullah (actively) imnsoweird..... and maybe hetalia.? i mean, i really want to be in the fandom but well not yet!
+ou not to mention my fandoms... countryhuman, countryball.. maybe, f1 sometimes, Hussain Abdullah (actively) imnsoweird..... and maybe hetalia.? i mean, i really want to be in the fandom but well not yet! andd i do play games! war games ehe... World war 2: Europe frontline andddd world conquer 4.. im still new at jt tho
 
 
 anyways that is.. all! u should know abt me then ! baibai stay awesome !!
