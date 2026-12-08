@@ -55,3 +55,30 @@ that's all then, and merry Christmas to the ones that celebrates, and happy holi
 
 
 
+
+
+
+
+
+<table id="resulttable" class="userbox" style="border-collapse: collapse; border-color: rgba(170, 187, 170, 0.933);">
+	<tbody><tr>
+		<td id="resultid" class="id" style="border: 1px solid rgba(170, 187, 170, 0.933); color: rgb(255, 255, 255); background: rgb(102, 102, 102); line-height: 1.2em;"></td>
+		<td id="resultinfo" class="info" style="border: 1px solid rgba(170, 187, 170, 0.933); color: rgb(255, 255, 255); background: rgb(119, 119, 119); line-height: 1.2em;">this user loves World War 2</td>
+	</tr>
+</tbody></table>
+					
+
+
+
+
+
+
+<table id="resulttable" class="userbox" style="border-collapse: collapse; border-color: rgba(170, 187, 170, 0.933);">
+	<tbody><tr>
+		<td id="resultid" class="id" style="border: 1px solid rgba(170, 187, 170, 0.933); color: rgb(255, 255, 255); background: rgb(102, 102, 102); line-height: 1.2em;"></td>
+		<td id="resultinfo" class="info" style="border: 1px solid rgba(170, 187, 170, 0.933); color: rgb(255, 255, 255); background: rgb(119, 119, 119); line-height: 1.2em;">this user hates people that disrespects them.</td>
+	</tr>
+</tbody></table>
+					
+
+
