@@ -19,7 +19,7 @@ you can c+h with me freely but tho enc, but unless i have dni or other in my nam
 
 
 
-i do have diagnosed with ADHD and anxiety so i don't talk very much or so. and i am pretty much sensitive towards people but if you are very nice and caring, i think i would consider you a good person. for me.
+i do have diagnosed with ADHD and anxiety. and i am asocial so i don't talk very much. and i am pretty much sensitive towards people but if you are very nice and caring, i think i would consider you a good person. to me. 
 
 
 
@@ -38,7 +38,7 @@ barely active fandoms: F1, hetalia and other shits.
 i love histories like world war 2 and malaysian history, though, i am trying my best to learn more about other histories if could. and i do play games like World war 2: Europe Frontline and World conquer 4. i am still new at it.
 
 
-no dni list shit, i block people freely,just don't talk about some religion stuff and act too weird and freakish towards me. if do, i will block you for eternity and wish to never see you such a freak again.
+no dni list shit, i block people freely,just don't talk about some religion stuff and act too weird and freakish towards me. if do, i will block you for eternity and wish to never see you freaks again.
 
 
 
